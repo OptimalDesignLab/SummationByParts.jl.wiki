@@ -8,7 +8,7 @@ The D matrix serves to approximate the first derivative of **u**.
 
 * Q matrix
 
-The relationship between the SBP operators is as follows: D **x** = H^{-1} Q **x**.
+The relationship between the SBP operators is as follows: D**x** = H^(-1)Q**x**.
 
 ***
 
