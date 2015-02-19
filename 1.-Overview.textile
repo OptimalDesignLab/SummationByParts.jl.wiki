@@ -1,14 +1,19 @@
 ## SBP Operators
 
-* D matrix
+The relationship between the SBP operators is as follows: D[*x*] = H[^-1^]Q[*x*].
+
+### D matrix
 
 The D matrix serves to approximate the first derivative of **u**. 
 
-* H matrix
+### H matrix
 
-* Q matrix
+H is a symmetric positive definite matrix.
 
-The relationship between the SBP operators is as follows: D[*x*] = H[^-1^]Q[*x*].
+### Q matrix
+
+
+
 
 ***
 
